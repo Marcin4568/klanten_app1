@@ -9,7 +9,6 @@ $customers = $stmt->fetchAll();
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
 <title>Customer List</title>
 </head>
-<body>
 <div class="container mt-4">
 <h2>Customers</h2>
 <table class="table table-striped">
